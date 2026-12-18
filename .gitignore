@@ -1,0 +1,28 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+.venv/
+
+# Environment variables
+#.env
+
+# Pytest
+.pytest_cache/
+.pytest_worker_jsons/
+
+# Test reports and logs
+reports/
+allure-results/
+allure-report/
+logs/
+
+# Playwright
+screenshots/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store

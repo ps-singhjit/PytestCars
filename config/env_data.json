@@ -1,0 +1,61 @@
+{
+  "UI": {
+    "QA": {
+      "url": "https://www.cargurus.ca/",
+      "user_email": "test_user_qa1@gmail.com",
+      "password": "User1Password"
+    },
+    "DEV": {
+      "url": "https://mail.rediff.com/cgi-bin/login.cgi",
+      "user_email": "test_user_qa2@gmail.com",
+      "password": "User1Password"
+    },
+    "QA1": {
+      "url": "https://automationexercise.com/",
+      "user_email": "test_user_qa3@gmail.com",
+      "password": "User1Password"
+    },
+    "DEV1": {
+      "url": "https://automationexercise.com/",
+      "user_email": "dev1@gmail.com",
+      "password": "DEVPassword"
+    },
+    "DEV2": {
+      "url": "https://automationexercise.com/",
+      "user_email": "dev2@gmail.com",
+      "password": "DEVPassword"
+    },
+    "DEV3": {
+      "url": "https://automationexercise.com/",
+      "user_email": "dev3@gmail.com",
+      "password": "DEVPassword"
+    },
+    "PROD": {
+      "url": "https://demoqa.com/browser-windows",
+      "user_email": "prod1@gmail.com",
+      "password": "PRODPassword"
+    },
+    "PROD2": {
+      "url": "https://automationexercise.com/",
+      "user_email": "prod2@gmail.com",
+      "password": "PRODPassword"
+    },
+    "PROD3": {
+      "url": "https://automationexercise.com/",
+      "user_email": "prod3@gmail.com",
+      "password": "PRODPassword"
+    }
+  },
+  "API": {
+    "QA": {
+      "base_url": "https://jsonplaceholder.org"
+    },
+    "LOCAL": {
+      "base_url": "https://jsonplaceholder.org"
+    },
+    "DEV": {
+      "base_url": "https://jsonplaceholder.org"
+    }
+  },
+  "DB": {}
+}
