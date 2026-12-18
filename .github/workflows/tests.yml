@@ -34,7 +34,7 @@ jobs:
         run: mkdir -p reports/html reports/html-plus logs screenshots
 
       - name: Run tests
-        run: python -m pytest --env qa --api_env local --browser_name chrome
+        run: python -m pytest --env qa --api_env local --browser_name chrome --tracing=retain-on-failure
 
       - name: Upload test reports
         if: always()
@@ -45,4 +45,5 @@ jobs:
             reports/
             logs/
             screenshots/
+            test-results/
           if-no-files-found: ignore
