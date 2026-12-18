@@ -24,7 +24,6 @@ class TestHomePage(BaseTest):
         env_data = load_env_data()  # Dynamically load env data
         url = env_data['url']
         page_instance.goto(url)
-        # page_instance.goto("https://www.cargurus.ca/")
 
         home_page = HomePage(page_instance)
         home_page.select_user_cars()
@@ -51,7 +50,6 @@ class TestHomePage(BaseTest):
 
     @pytest.mark.parametrize("make,model,postal_code", get_make_model_postal_code())
     def test_search_without_postalcode(self, make, model, postal_code, page_instance):
-        # page_instance.goto("https://www.cargurus.ca/")
         env_data = load_env_data()  # Dynamically load env data
         url = env_data['url']
         page_instance.goto(url)

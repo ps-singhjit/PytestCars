@@ -33,6 +33,7 @@ def page_instance(request, playwright: Playwright, browser_context_args):
     global context
     global page
 
+    is_headless = os.getenv("RUN_LOCATION", "") == "CI"
     command_line_environment = request.config.getoption("--env")
     env_file_environment = os.getenv("TEST_ENV", "")
     if command_line_environment:
@@ -52,11 +53,11 @@ def page_instance(request, playwright: Playwright, browser_context_args):
         raise ValueError("BROWSER environment variable not set.")
 
     if browser_name.lower() == 'chrome':
-        browser = playwright.chromium.launch(headless=False)
+        browser = playwright.chromium.launch(headless=is_headless)
     elif browser_name.lower() == 'firefox':
-        browser = playwright.firefox.launch(headless=False)
+        browser = playwright.firefox.launch(headless=is_headless)
     elif browser_name.lower() == 'safari':
-        browser = playwright.webkit.launch(headless=False)
+        browser = playwright.webkit.launch(headless=is_headless)
     else:
         print("Invalid browser name provided. Correct options are :: chrome, firefox, safari.")
         raise ValueError(
